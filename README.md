@@ -29,26 +29,7 @@ Aplikasi web daftar kegiatan (*To Do List*) yang dibangun menggunakan **React** 
 5. **Conditional Rendering:** Menampilkan pesan ketika daftar kegiatan kosong, mengatur tampilan panel statistik, serta menampilkan catatan hanya saat tombol catatan diaktifkan.
 6. **List Rendering:** Menampilkan array daftar kegiatan, kartu statistik, dan tombol filter menggunakan fungsi `.map()` dengan atribut `key` yang unik.
 
-## Struktur Folder
-```text
-todolist-react/
-├── src/
-│   ├── components/
-│   │   ├── Navbar.jsx
-│   │   ├── StatsCard.jsx
-│   │   ├── TaskForm.jsx
-│   │   ├── FilterBar.jsx
-│   │   ├── TaskItem.jsx
-│   │   └── Footer.jsx
-│   ├── App.jsx
-│   ├── App.css
-│   ├── index.css
-│   └── main.jsx
-├── index.html
-├── package.json
-└── README.md
-
-Penjelasan singkat mengenai komponen React yang dibuat serta penggunaan props, state, dan event handling :
+**Penjelasan singkat mengenai komponen React yang dibuat serta penggunaan props, state, dan event handling :**
 
 1. Struktur Komponen React
 
@@ -91,3 +72,24 @@ Aplikasi merespons interaksi pengguna melalui beberapa *event handler*:
 
 - `onSubmit` (`TaskForm.jsx`): Menangani pengiriman formulir saat tombol "+ Tambah ke Daftar" ditekan, sekaligus mencegah *refresh* halaman dengan `e.preventDefault()`.
 - `onChange` (`TaskForm.jsx
+
+## Struktur Folder
+```text
+todolist-react/
+├── src/
+│   ├── components/
+│   │   ├── Navbar.jsx
+│   │   ├── StatsCard.jsx
+│   │   ├── TaskForm.jsx
+│   │   ├── FilterBar.jsx
+│   │   ├── TaskItem.jsx
+│   │   └── Footer.jsx
+│   ├── App.jsx
+│   ├── App.css
+│   ├── index.css
+│   └── main.jsx
+├── index.html
+├── package.json
+└── README.md
+
+
